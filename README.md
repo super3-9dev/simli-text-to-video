@@ -15,7 +15,7 @@ Get the ElevenLabs API key at [Elevenlabs.io](https://elevenlabs.io/)
 ### 2. Clone the repository
 
 ```
-git clone https://github.com/simliai/simli_text_to_video
+git clone https://github.com/whitecat06821/simli-text-to-video
 ```
 
 ### 3. Install dependencies
